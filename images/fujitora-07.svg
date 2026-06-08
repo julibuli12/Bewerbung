@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 950" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g" cx="67%" cy="32%" r="80%">
+      <stop offset="0%" stop-color="#7c2cff" stop-opacity="0.88"/>
+      <stop offset="38%" stop-color="#1b0d31"/>
+      <stop offset="100%" stop-color="#020204"/>
+    </radialGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8c6ff"/>
+      <stop offset="1" stop-color="#7a33ff"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="950" fill="url(#g)"/>
+  <g opacity="0.12" stroke="#ffffff" stroke-width="2">
+    <line x1="0" y1="-200" x2="1600" y2="-20"/><line x1="0" y1="-80" x2="1600" y2="100"/><line x1="0" y1="40" x2="1600" y2="220"/><line x1="0" y1="160" x2="1600" y2="340"/><line x1="0" y1="280" x2="1600" y2="460"/><line x1="0" y1="400" x2="1600" y2="580"/><line x1="0" y1="520" x2="1600" y2="700"/><line x1="0" y1="640" x2="1600" y2="820"/><line x1="0" y1="760" x2="1600" y2="940"/><line x1="0" y1="880" x2="1600" y2="1060"/>
+    <line x1="0" y1="0" x2="-220" y2="950"/><line x1="130" y1="0" x2="-90" y2="950"/><line x1="260" y1="0" x2="40" y2="950"/><line x1="390" y1="0" x2="170" y2="950"/><line x1="520" y1="0" x2="300" y2="950"/><line x1="650" y1="0" x2="430" y2="950"/><line x1="780" y1="0" x2="560" y2="950"/><line x1="910" y1="0" x2="690" y2="950"/><line x1="1040" y1="0" x2="820" y2="950"/><line x1="1170" y1="0" x2="950" y2="950"/><line x1="1300" y1="0" x2="1080" y2="950"/><line x1="1430" y1="0" x2="1210" y2="950"/><line x1="1560" y1="0" x2="1340" y2="950"/><line x1="1690" y1="0" x2="1470" y2="950"/>
+  </g>
+  <circle cx="1220" cy="210" r="105" fill="#1c0a30" stroke="#9c4dff" stroke-width="8" filter="url(#glow)"/>
+  <circle cx="1218" cy="210" r="68" fill="#351263" opacity=".75"/>
+  <path d="M910 120 L1015 760" stroke="url(#s)" stroke-width="18" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M980 135 L1027 138 L1021 188 L940 176 Z" fill="#eee8ff" opacity=".9"/>
+  <g transform="translate(720 220)">
+    <path d="M190 75 C270 85 310 160 303 250 C298 323 250 395 177 407 C105 397 52 333 47 250 C40 157 100 84 190 75Z" fill="#15121b" stroke="#6f37c7" stroke-width="8"/>
+    <path d="M85 210 C125 178 235 178 277 211" fill="none" stroke="#d8c6ff" stroke-width="10" opacity=".8"/>
+    <path d="M100 260 C138 290 225 291 260 260" fill="none" stroke="#9c4dff" stroke-width="8" opacity=".65"/>
+    <path d="M36 108 C125 12 255 20 339 118 C282 82 98 80 36 108Z" fill="#262230"/>
+    <path d="M112 392 L248 392 L315 615 L45 615Z" fill="#211d2a" stroke="#6f37c7" stroke-width="7"/>
+    <path d="M45 458 L315 458" stroke="#eee8ff" stroke-width="14" opacity=".75"/>
+  </g>
+  <g opacity=".65" filter="url(#glow)">
+    <circle cx="250" cy="700" r="110" fill="none" stroke="#9c4dff" stroke-width="4"/>
+    <circle cx="255" cy="705" r="170" fill="none" stroke="#9c4dff" stroke-width="2"/>
+    <circle cx="250" cy="700" r="235" fill="none" stroke="#9c4dff" stroke-width="1"/>
+  </g>
+  <rect x="90" y="610" width="780" height="210" rx="28" fill="#050509" opacity=".72" stroke="#9c4dff" stroke-opacity=".35"/>
+  <text x="130" y="690" fill="#9c4dff" font-family="Georgia,serif" font-size="50" font-weight="700">Konzept</text>
+  <text x="130" y="755" fill="#ffffff" font-family="Arial,sans-serif" font-size="82" font-weight="800">Gerechtigkeit</text>
+  <text x="132" y="800" fill="#cec1e8" font-family="Arial,sans-serif" font-size="30">Schutz vor blindem Gehorsam</text>
+</svg>
